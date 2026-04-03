@@ -1,0 +1,40 @@
+{
+  "name": "留影机 · MemoryReel",
+  "short_name": "留影机",
+  "description": "沉浸式线性时间影像日记，用胶片的方式记录你的人生时光轴",
+  "start_url": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["lifestyle", "photo"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "记录新帧",
+      "short_name": "记录",
+      "description": "添加一帧新的记忆",
+      "url": "./?action=add",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    }
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
+}
